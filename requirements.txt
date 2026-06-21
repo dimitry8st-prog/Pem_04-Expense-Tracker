@@ -1,0 +1,15 @@
+# Telegram Bot
+aiogram>=3.13.0,<4.0.0
+
+# OpenAI API (Whisper, GPT-4o Vision, GPT-4o-mini + structured outputs)
+openai>=1.54.0
+
+# Конфигурация
+python-dotenv>=1.0.0
+
+# Pydantic-схемы для parse API
+pydantic>=2.9.0
+
+# Google Sheets (опционально — включите GOOGLE_SHEETS_ENABLED=true)
+gspread>=6.1.0
+google-auth>=2.35.0
